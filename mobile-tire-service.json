@@ -1,0 +1,239 @@
+{
+  "brand": {
+    "name": "Mobile Tire Pro",
+    "logo": "assets/logo.svg",
+    "tagline": "Tire Service Experts • We Come to You",
+    "phone": "(555) 123-4567",
+    "email": "info@mobiletirepro.com"
+  },
+  "themeVars": {
+    "color-primary": "#dc2626",
+    "color-accent": "#ef4444",
+    "color-success": "#10b981",
+    "color-warning": "#f59e0b",
+    "color-danger": "#ef4444"
+  },
+  "nav": [
+    {"label": "Services", "href": "#services"},
+    {"label": "Book Service", "href": "#contact"},
+    {"label": "Pricing", "href": "#pricing"},
+    {"label": "About", "href": "#about"},
+    {"label": "Contact", "href": "#contact"}
+  ],
+  "hero": {
+    "eyebrow": "🚗 Mobile Tire Service",
+    "title": "Tire service at your location",
+    "subtitle": "Professional tire installation, repair, and replacement. We come to you at home, work, or on the road. Same-day service available for most locations.",
+    "cta": [
+      {"label": "📞 Book Service", "href": "#contact"},
+      {"label": "ℹ️ Learn More", "href": "#services", "variant": "secondary"}
+    ],
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80",
+    "imageAlt": "Mobile tire service van with professional technician"
+  },
+  "about": {
+    "title": "Our Story",
+    "body": "Founded in 2020, Mobile Tire Pro brings professional tire service directly to you. Our certified technicians travel to your location with state-of-the-art equipment, saving you time and hassle.",
+    "subtitle": "Why choose Mobile Tire Pro",
+    "features": [
+      "🚗 We come to you",
+      "⚡ Same-day service",
+      "🛡️ Warranty on all work",
+      "💰 Competitive pricing",
+      "🔧 Professional equipment",
+      "⭐ 5-star customer service"
+    ],
+    "owner": {
+      "name": "Mike Johnson",
+      "title": "Owner & Lead Technician",
+      "bio": "Certified tire specialist with 10+ years of experience. Mike specializes in mobile tire service and has served thousands of satisfied customers.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+      "imageAlt": "Mike Johnson, Owner"
+    }
+  },
+  "products": [
+    {
+      "name": "Tire Installation",
+      "price": 25,
+      "description": "Professional tire installation with proper torque and balancing",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+      "imageAlt": "Tire installation service",
+      "category": "Installation",
+      "duration": "30-45 minutes",
+      "warranty": "90 days",
+      "popular": true
+    },
+    {
+      "name": "Tire Replacement",
+      "price": 0,
+      "description": "Full tire replacement service including removal and installation",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+      "imageAlt": "Tire replacement service",
+      "category": "Replacement",
+      "duration": "45-60 minutes",
+      "warranty": "90 days"
+    },
+    {
+      "name": "Tire Repair",
+      "price": 35,
+      "description": "Professional patch and plug repair for punctured tires",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+      "imageAlt": "Tire repair service",
+      "category": "Repair",
+      "duration": "20-30 minutes",
+      "warranty": "6 months"
+    },
+    {
+      "name": "Tire Rotation",
+      "price": 40,
+      "description": "Four-tire rotation to ensure even wear and extend tire life",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+      "imageAlt": "Tire rotation service",
+      "category": "Maintenance",
+      "duration": "30-45 minutes",
+      "warranty": "N/A"
+    },
+    {
+      "name": "Flat Tire Service",
+      "price": 50,
+      "description": "Emergency flat tire repair or replacement at your location",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+      "imageAlt": "Flat tire service",
+      "category": "Emergency",
+      "duration": "30-60 minutes",
+      "warranty": "90 days",
+      "popular": true
+    },
+    {
+      "name": "Tire Pressure Check",
+      "price": 15,
+      "description": "Complete tire pressure check and adjustment for all tires",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+      "imageAlt": "Tire pressure check",
+      "category": "Maintenance",
+      "duration": "15-20 minutes",
+      "warranty": "N/A"
+    }
+  ],
+  "testimonials": {
+    "title": "Customer Reviews",
+    "subtitle": "What our customers say about our service",
+    "items": [
+      {
+        "text": "Got a flat tire at work and they came right over! Fixed it in 30 minutes. Amazing service!",
+        "author": "Sarah Martinez",
+        "location": "Regular Customer",
+        "rating": 5,
+        "date": "1 week ago",
+        "image": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80",
+        "imageAlt": "Sarah Martinez"
+      },
+      {
+        "text": "They came to my house on a Sunday and replaced all four tires. Professional, fast, and affordable!",
+        "author": "Robert Chen",
+        "location": "Homeowner",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+        "imageAlt": "Robert Chen"
+      },
+      {
+        "text": "Best mobile tire service I've ever used. They saved me from being stranded on the highway!",
+        "author": "Jennifer Lee",
+        "location": "Business Owner",
+        "rating": 5,
+        "date": "3 days ago",
+        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
+        "imageAlt": "Jennifer Lee"
+      },
+      {
+        "text": "Fast, reliable, and professional. They rotated my tires while I was at work. So convenient!",
+        "author": "David Wilson",
+        "location": "Fleet Manager",
+        "rating": 5,
+        "date": "5 days ago",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
+        "imageAlt": "David Wilson"
+      }
+    ],
+    "stats": {
+      "averageRating": 4.9,
+      "totalReviews": 234,
+      "googleRating": 4.8,
+      "yelpRating": 4.9
+    }
+  },
+  "contact": {
+    "title": "Book Your Service",
+    "subtitle": "Call or book online - we'll come to you",
+    "phone": "(555) 123-4567",
+    "email": "info@mobiletirepro.com",
+    "address": "123 Service Road, Springfield, IL 62701",
+    "coordinates": {
+      "lat": 39.7817,
+      "lng": -89.6501
+    },
+    "serviceArea": "We serve Springfield and surrounding areas within 30 miles",
+    "accessibility": "Mobile service - we come to your location",
+    "hours": {
+      "title": "Service Hours",
+      "items": [
+        "Monday - Friday: 7:00 AM - 8:00 PM",
+        "Saturday: 8:00 AM - 6:00 PM",
+        "Sunday: 9:00 AM - 5:00 PM"
+      ],
+      "note": "Emergency service available 24/7"
+    },
+    "booking": {
+      "phone": "(555) 123-4567",
+      "online": "https://mobiletirepro.com/book",
+      "note": "Book online or call for same-day service"
+    }
+  },
+  "social": {
+    "facebook": "https://facebook.com/mobiletirepro",
+    "instagram": "https://instagram.com/mobiletirepro",
+    "googleMaps": "https://maps.google.com/mobiletirepro",
+    "yelp": "https://yelp.com/biz/mobiletirepro-springfield",
+    "twitter": "https://twitter.com/mobiletirepro"
+  },
+  "events": {
+    "title": "Special Services",
+    "subtitle": "Additional services to keep you on the road",
+    "items": [
+      {
+        "title": "Fleet Service",
+        "description": "Special rates for businesses with multiple vehicles",
+        "schedule": "Available by arrangement",
+        "price": "Volume discounts available"
+      },
+      {
+        "title": "Seasonal Tire Change",
+        "description": "Switch between summer and winter tires at your location",
+        "schedule": "Available during business hours",
+        "price": "Starting at $40"
+      },
+      {
+        "title": "Roadside Assistance",
+        "description": "24/7 emergency tire service for stranded motorists",
+        "schedule": "24/7 availability",
+        "price": "Emergency rates apply"
+      }
+    ]
+  },
+  "footer": {
+    "text": "🚗 Mobile Tire Pro • Tire Service Experts Since 2020",
+    "links": [
+      {"label": "Privacy Policy", "href": "#privacy"},
+      {"label": "Terms of Service", "href": "#terms"},
+      {"label": "Careers", "href": "#careers"},
+      {"label": "Warranty", "href": "#warranty"}
+    ],
+    "awards": [
+      "Best Mobile Service 2023",
+      "Customer Service Excellence",
+      "Trusted Business Award"
+    ]
+  }
+}
+
