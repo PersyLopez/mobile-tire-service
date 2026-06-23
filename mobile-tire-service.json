@@ -1,239 +1,211 @@
 {
   "brand": {
-    "name": "Mobile Tire Pro",
-    "logo": "assets/logo.svg",
-    "tagline": "Tire Service Experts • We Come to You",
-    "phone": "(555) 123-4567",
-    "email": "info@mobiletirepro.com"
+    "name": "Fix&Go Mobile Tire Service",
+    "alternateName": "Fix&Go",
+    "logo": "public/assets/logo.svg",
+    "tagline": "24/7 Emergency Auto Repair • We Come to You",
+    "phone": "(609) 349-0879",
+    "email": "EMAIL_PLACEHOLDER"
   },
   "themeVars": {
     "color-primary": "#dc2626",
-    "color-accent": "#ef4444",
-    "color-success": "#10b981",
-    "color-warning": "#f59e0b",
-    "color-danger": "#ef4444"
+    "color-accent": "#3b82f6",
+    "color-success": "#28a745",
+    "color-warning": "#ffd700",
+    "color-danger": "#dc3545"
   },
   "nav": [
+    {"label": "Home", "href": "/"},
     {"label": "Services", "href": "#services"},
-    {"label": "Book Service", "href": "#contact"},
-    {"label": "Pricing", "href": "#pricing"},
+    {"label": "Reviews", "href": "#reviews"},
     {"label": "About", "href": "#about"},
     {"label": "Contact", "href": "#contact"}
   ],
   "hero": {
-    "eyebrow": "🚗 Mobile Tire Service",
-    "title": "Tire service at your location",
-    "subtitle": "Professional tire installation, repair, and replacement. We come to you at home, work, or on the road. Same-day service available for most locations.",
+    "title": "Professional Mobile Tire & Auto Repair Service",
+    "subtitle": "24/7 mobile tire and auto repair services throughout New Jersey and Pennsylvania. We come to you - at home, work, or roadside!",
+    "emergencyPhone": "(609) 349-0879",
     "cta": [
-      {"label": "📞 Book Service", "href": "#contact"},
-      {"label": "ℹ️ Learn More", "href": "#services", "variant": "secondary"}
+      {"label": "📞 (609) 349-0879", "href": "tel:+16093490879"},
+      {"label": "Call Now", "href": "tel:+16093490879", "variant": "secondary"}
     ],
-    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80",
-    "imageAlt": "Mobile tire service van with professional technician"
+    "imageAlt": "Fix&Go Mobile Tire Service - Professional mobile tire and auto repair van"
   },
-  "about": {
-    "title": "Our Story",
-    "body": "Founded in 2020, Mobile Tire Pro brings professional tire service directly to you. Our certified technicians travel to your location with state-of-the-art equipment, saving you time and hassle.",
-    "subtitle": "Why choose Mobile Tire Pro",
-    "features": [
-      "🚗 We come to you",
-      "⚡ Same-day service",
-      "🛡️ Warranty on all work",
-      "💰 Competitive pricing",
-      "🔧 Professional equipment",
-      "⭐ 5-star customer service"
-    ],
-    "owner": {
-      "name": "Mike Johnson",
-      "title": "Owner & Lead Technician",
-      "bio": "Certified tire specialist with 10+ years of experience. Mike specializes in mobile tire service and has served thousands of satisfied customers.",
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
-      "imageAlt": "Mike Johnson, Owner"
+  "services": [
+    {
+      "id": "tire-repair",
+      "name": "🚗 Tire Repair",
+      "description": "Flat tire, puncture repair",
+      "category": "Tire"
+    },
+    {
+      "id": "battery-replacement",
+      "name": "🔋 Battery Service",
+      "description": "Battery replacement, jump starts",
+      "category": "Electrical"
+    },
+    {
+      "id": "tire-replacement",
+      "name": "🔄 Tire Replacement",
+      "description": "New tire installation at your location",
+      "category": "Tire"
+    },
+    {
+      "id": "oil-change",
+      "name": "🛢️ Oil Change",
+      "description": "Engine oil and filter service",
+      "category": "Maintenance"
+    },
+    {
+      "id": "brake-service",
+      "name": "🛑 Brake Service",
+      "description": "Brake inspection and repair",
+      "category": "Brakes"
+    },
+    {
+      "id": "diagnostic",
+      "name": "🔍 Diagnostic",
+      "description": "Check engine light, warning light troubleshooting",
+      "category": "Diagnostic"
+    },
+    {
+      "id": "other",
+      "name": "⚙️ Other Service",
+      "description": "Custom repair services (quote provided)",
+      "category": "Other"
     }
-  },
-  "products": [
+  ],
+  "serviceCards": [
     {
-      "name": "Tire Installation",
-      "price": 25,
-      "description": "Professional tire installation with proper torque and balancing",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "imageAlt": "Tire installation service",
-      "category": "Installation",
-      "duration": "30-45 minutes",
-      "warranty": "90 days",
-      "popular": true
+      "title": "🚗 Mobile Tire Services",
+      "description": "Tire repair, rotation, installation at your location. We bring the equipment to you."
     },
     {
-      "name": "Tire Replacement",
-      "price": 0,
-      "description": "Full tire replacement service including removal and installation",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "imageAlt": "Tire replacement service",
-      "category": "Replacement",
-      "duration": "45-60 minutes",
-      "warranty": "90 days"
+      "title": "🔋 Battery Services",
+      "description": "Battery replacement, jump starts, and electrical system diagnostics at your location."
     },
     {
-      "name": "Tire Repair",
-      "price": 35,
-      "description": "Professional patch and plug repair for punctured tires",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "imageAlt": "Tire repair service",
-      "category": "Repair",
-      "duration": "20-30 minutes",
-      "warranty": "6 months"
+      "title": "🛢️ Oil Change Service",
+      "description": "Professional oil change and filter replacement service at your home or office."
     },
     {
-      "name": "Tire Rotation",
-      "price": 40,
-      "description": "Four-tire rotation to ensure even wear and extend tire life",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "imageAlt": "Tire rotation service",
-      "category": "Maintenance",
-      "duration": "30-45 minutes",
-      "warranty": "N/A"
+      "title": "🛑 Brake Service",
+      "description": "Brake inspection, pad replacement, and rotor service at your location."
     },
     {
-      "name": "Flat Tire Service",
-      "price": 50,
-      "description": "Emergency flat tire repair or replacement at your location",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "imageAlt": "Flat tire service",
-      "category": "Emergency",
-      "duration": "30-60 minutes",
-      "warranty": "90 days",
-      "popular": true
-    },
-    {
-      "name": "Tire Pressure Check",
-      "price": 15,
-      "description": "Complete tire pressure check and adjustment for all tires",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "imageAlt": "Tire pressure check",
-      "category": "Maintenance",
-      "duration": "15-20 minutes",
-      "warranty": "N/A"
+      "title": "🔍 Diagnostic Services",
+      "description": "Check engine light diagnosis, warning light troubleshooting, and system diagnostics."
     }
   ],
   "testimonials": {
-    "title": "Customer Reviews",
-    "subtitle": "What our customers say about our service",
+    "title": "What Our Customers Say",
+    "averageRating": 5.0,
+    "totalReviews": 4,
+    "googleRating": 5.0,
+    "googleReviewsUrl": "https://www.google.com/maps/place/Fix+and+go+mobile+tire+service+LLC",
     "items": [
       {
-        "text": "Got a flat tire at work and they came right over! Fixed it in 30 minutes. Amazing service!",
-        "author": "Sarah Martinez",
-        "location": "Regular Customer",
+        "author": "Sherif Mohamed",
+        "initials": "SM",
         "rating": 5,
-        "date": "1 week ago",
-        "image": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80",
-        "imageAlt": "Sarah Martinez"
+        "text": "Great service, honest, professional, on time, 24/7 no lies, deserves every penny. Please use them, they are really good guys.",
+        "date": "2024-10-21"
       },
       {
-        "text": "They came to my house on a Sunday and replaced all four tires. Professional, fast, and affordable!",
-        "author": "Robert Chen",
-        "location": "Homeowner",
+        "author": "Veronica Cifuentes",
+        "initials": "VC",
         "rating": 5,
-        "date": "2 weeks ago",
-        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
-        "imageAlt": "Robert Chen"
+        "text": "Excellent work",
+        "date": "2024-10-21"
       },
       {
-        "text": "Best mobile tire service I've ever used. They saved me from being stranded on the highway!",
-        "author": "Jennifer Lee",
-        "location": "Business Owner",
+        "author": "Michael Perez",
+        "initials": "MP",
         "rating": 5,
-        "date": "3 days ago",
-        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
-        "imageAlt": "Jennifer Lee"
+        "text": "Great service and very professional. Highly recommend!",
+        "date": "2024-10-14"
       },
       {
-        "text": "Fast, reliable, and professional. They rotated my tires while I was at work. So convenient!",
-        "author": "David Wilson",
-        "location": "Fleet Manager",
+        "author": "Sandy Sanchez",
+        "initials": "SS",
         "rating": 5,
-        "date": "5 days ago",
-        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
-        "imageAlt": "David Wilson"
+        "text": "Fast response and excellent service. Very satisfied!",
+        "date": "2024-09-30"
       }
-    ],
-    "stats": {
-      "averageRating": 4.9,
-      "totalReviews": 234,
-      "googleRating": 4.8,
-      "yelpRating": 4.9
-    }
+    ]
+  },
+  "about": {
+    "title": "About Fix&Go",
+    "body": "Professional mobile tire and auto repair services. 24/7 emergency service available. We come to you! Fix&Go Mobile Tire Service has been serving New Jersey and Pennsylvania since 2020, providing reliable mobile tire and auto repair services. Our certified technicians travel to your location with state-of-the-art equipment, saving you time and hassle.",
+    "features": [
+      "✅ We come to you - no need to leave your location",
+      "✅ 24/7 emergency service available",
+      "✅ Same-day service for most locations",
+      "✅ Professional certified technicians",
+      "✅ Competitive pricing and transparent quotes",
+      "✅ Serving all of New Jersey and Pennsylvania"
+    ]
   },
   "contact": {
-    "title": "Book Your Service",
-    "subtitle": "Call or book online - we'll come to you",
-    "phone": "(555) 123-4567",
-    "email": "info@mobiletirepro.com",
-    "address": "123 Service Road, Springfield, IL 62701",
-    "coordinates": {
-      "lat": 39.7817,
-      "lng": -89.6501
-    },
-    "serviceArea": "We serve Springfield and surrounding areas within 30 miles",
-    "accessibility": "Mobile service - we come to your location",
-    "hours": {
-      "title": "Service Hours",
-      "items": [
-        "Monday - Friday: 7:00 AM - 8:00 PM",
-        "Saturday: 8:00 AM - 6:00 PM",
-        "Sunday: 9:00 AM - 5:00 PM"
-      ],
-      "note": "Emergency service available 24/7"
-    },
-    "booking": {
-      "phone": "(555) 123-4567",
-      "online": "https://mobiletirepro.com/book",
-      "note": "Book online or call for same-day service"
-    }
+    "title": "Need Help? Contact Us Now!",
+    "subtitle": "Available 24/7 for emergency roadside assistance throughout New Jersey and Pennsylvania.",
+    "phone": "(609) 349-0879",
+    "email": "EMAIL_PLACEHOLDER",
+    "serviceArea": "New Jersey & Pennsylvania",
+    "hours": "24/7"
   },
   "social": {
-    "facebook": "https://facebook.com/mobiletirepro",
-    "instagram": "https://instagram.com/mobiletirepro",
-    "googleMaps": "https://maps.google.com/mobiletirepro",
-    "yelp": "https://yelp.com/biz/mobiletirepro-springfield",
-    "twitter": "https://twitter.com/mobiletirepro"
+    "facebook": "https://www.facebook.com/share/14Pms3U1HUB/?mibextid=wwXIfr",
+    "instagram": "https://www.instagram.com/fixgomobile",
+    "tiktok": "https://www.tiktok.com/@fix.and.go.tires",
+    "googleMaps": "https://www.google.com/maps/place/Fix+and+go+mobile+tire+service+LLC"
   },
-  "events": {
-    "title": "Special Services",
-    "subtitle": "Additional services to keep you on the road",
-    "items": [
-      {
-        "title": "Fleet Service",
-        "description": "Special rates for businesses with multiple vehicles",
-        "schedule": "Available by arrangement",
-        "price": "Volume discounts available"
-      },
-      {
-        "title": "Seasonal Tire Change",
-        "description": "Switch between summer and winter tires at your location",
-        "schedule": "Available during business hours",
-        "price": "Starting at $40"
-      },
-      {
-        "title": "Roadside Assistance",
-        "description": "24/7 emergency tire service for stranded motorists",
-        "schedule": "24/7 availability",
-        "price": "Emergency rates apply"
-      }
-    ]
+  "faq": [
+    {
+      "question": "Do you come to my location for tire repair?",
+      "answer": "Yes! Fix&Go Mobile Tire Service comes to you at home, work, or roadside. We provide 24/7 mobile tire and auto repair services throughout New Jersey and Pennsylvania."
+    },
+    {
+      "question": "How quickly can you arrive for emergency service?",
+      "answer": "For emergency roadside assistance, we typically arrive within 30-60 minutes depending on your location in New Jersey or Pennsylvania. We offer same-day service for most locations."
+    },
+    {
+      "question": "What areas do you serve?",
+      "answer": "We serve all of New Jersey and Pennsylvania. Our mobile service comes to you wherever you are - at home, work, or if you're stranded on the roadside."
+    },
+    {
+      "question": "What services do you provide?",
+      "answer": "We provide tire repair, tire replacement, battery service, jump starts, oil changes, brake service, and diagnostic services. All services are performed at your location."
+    },
+    {
+      "question": "Do you work on all vehicle types?",
+      "answer": "Yes, we service cars, trucks, SUVs, and vans. Our mobile service is equipped to handle most vehicle types for tire and basic auto repair services."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept cash, credit cards, and debit cards. Payment is collected after service completion at your location."
+    }
+  ],
+  "structuredData": {
+    "@type": "AutomotiveBusiness",
+    "priceRange": "$$",
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "Cash, Credit Card, Debit Card",
+    "areaServed": ["US-NJ", "US-PA"],
+    "geo": {
+      "latitude": 40.2206,
+      "longitude": -74.7597
+    }
   },
   "footer": {
-    "text": "🚗 Mobile Tire Pro • Tire Service Experts Since 2020",
+    "text": "🚨 Fix&Go Mobile Tire Service • 24/7 Emergency Service",
     "links": [
-      {"label": "Privacy Policy", "href": "#privacy"},
-      {"label": "Terms of Service", "href": "#terms"},
-      {"label": "Careers", "href": "#careers"},
-      {"label": "Warranty", "href": "#warranty"}
+      {"label": "Services", "href": "#services"},
+      {"label": "Google Reviews", "href": "#reviews"},
+      {"label": "About", "href": "#about"},
+      {"label": "Contact", "href": "#contact"},
+      {"label": "Schedule", "href": "enhanced-schedule.html"}
     ],
-    "awards": [
-      "Best Mobile Service 2023",
-      "Customer Service Excellence",
-      "Trusted Business Award"
-    ]
+    "copyright": "2024 Fix&Go Mobile Tire Service. All rights reserved."
   }
 }
-

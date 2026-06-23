@@ -1,49 +1,69 @@
-# Mobile Tire Service Template
+# Fix&Go Mobile Tire Service
 
-A dedicated repository for the Mobile Tire Service website template.
+**24/7 Emergency Mobile Tire and Auto Repair** — Serving New Jersey and Pennsylvania.
+
+This repository contains the full source code for the Fix&Go Mobile Tire Service website, deployed on Vercel at [fixngomobile.com](https://fixngomobile.com/).
 
 ## Overview
 
-This repository contains the Mobile Tire Service template for the Active Directory website builder platform. The template is designed for mobile tire service businesses that provide on-site tire installation, repair, and replacement services.
+Fix&Go provides professional mobile tire and auto repair services throughout New Jersey and Pennsylvania. The website allows customers to request service, browse available services, read reviews, and contact the business 24/7.
 
 ## Structure
 
 ```
 mobile-tire-service/
-├── mobile-tire-service.json    # Main template configuration file
-├── mobile-tire-service-project/ # Project-specific files and documentation
-│   ├── docs/                   # Documentation
-│   ├── config/                 # Configuration files
-│   ├── assets/                 # Template-specific assets
-│   └── README.md               # Project documentation
-└── README.md                   # This file
+├── index.html              # Main landing page
+├── style.css               # Styles (45KB)
+├── main.js                 # JavaScript (62KB) — service selection
+│                           #   form, TikTok carousel, etc.
+├── sitemap.xml             # Search engine sitemap
+├── public/
+│   └── assets/
+│       ├── favicon.svg     # Favicon
+│       ├── logo.svg        # Brand logo
+│       └── hero-placeholder.jpg  # Hero image (placeholder)
+├── mobile-tire-service.json  # Template data (for platform import)
+└── README.md
 ```
 
-## Template Features
+## Features
 
-- Mobile tire installation and replacement
-- Tire repair services
-- Tire rotation and maintenance
-- Emergency flat tire service
-- Fleet service options
-- Seasonal tire change services
-- Roadside assistance
+- **24/7 Service Request** — Multi-step form with service selection, contact info, location, vehicle details, and scheduling
+- **TikTok Video Carousel** — Embedded TikTok video showcase
+- **Google Reviews Integration** — Real customer reviews pulled from Google Business Profile
+- **SEO Optimized** — Full Open Graph, Twitter Cards, JSON-LD structured data (AutomotiveBusiness + FAQPage schemas)
+- **Mobile-First Responsive** — Works on all devices
+- **Accessible** — Skip links, ARIA labels, keyboard navigation, prefers-reduced-motion
 
-## Usage
+## Services
 
-This template is designed to work with the Active Directory website builder platform. The template JSON file can be imported into the platform to create a fully functional website for mobile tire service businesses.
+| Service | Description |
+|---------|-------------|
+| 🚗 Tire Repair | Flat tire, puncture repair |
+| 🔋 Battery Service | Battery replacement, jump starts |
+| 🔄 Tire Replacement | New tire installation at your location |
+| 🛢️ Oil Change | Engine oil and filter service |
+| 🛑 Brake Service | Brake inspection and repair |
+| 🔍 Diagnostic | Check engine light, warning light troubleshooting |
+| ⚙️ Other Service | Custom repair services (quote provided) |
 
-## Template Configuration
+## Deployment
 
-The template includes:
-- Service listings with pricing
-- Customer testimonials
-- Contact information and booking
-- Service area information
-- Business hours and emergency service availability
-- Social media integration
+The site is deployed on **Vercel**. Pushes to the `main` branch automatically trigger a new deployment.
+
+To deploy locally:
+```bash
+# Serve with any static file server
+npx serve .
+# or python3 -m http.server
+```
+
+## Social Media
+
+- Facebook: [Fix&Go](https://www.facebook.com/share/14Pms3U1HUB/?mibextid=wwXIfr)
+- Instagram: [@fixgomobile](https://www.instagram.com/fixgomobile)
+- TikTok: [@fix.and.go.tires](https://www.tiktok.com/@fix.and.go.tires)
 
 ## License
 
-This template is part of the Active Directory project.
-
+Part of the Active Directory project.
